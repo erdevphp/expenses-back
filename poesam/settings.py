@@ -30,7 +30,7 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://localhost:5174",
     "http://127.0.0.1:5173",
-    "https://ton-frontend.vercel.app",  # Pour la prod
+    "https://expenses-front-inky.vercel.app",  # Pour la prod
 ]
 
 CORS_ALLOW_CREDENTIALS = True
