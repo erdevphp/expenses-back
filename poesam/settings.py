@@ -164,10 +164,9 @@ REST_AUTH = {
     'JWT_AUTH_COOKIE': 'access_token',
     'JWT_AUTH_REFRESH_COOKIE': 'refresh_token',
     'JWT_AUTH_HTTPONLY': True,
-    'JWT_AUTH_SAMESITE': 'Lax',
-    'JWT_AUTH_COOKIE_SAMESITE': 'Lax',
-    'JWT_AUTH_COOKIE_USE_SECURE': False,
-    'JWT_AUTH_SECURE': False,
+    'JWT_AUTH_SAMESITE': 'None',        # Un seul des deux
+    'JWT_AUTH_COOKIE_USE_SECURE': True,  # Doit être True avec SameSite=None
+    'JWT_AUTH_SECURE': True,            # Doit être True avec SameSite=None
     "USER_DETAILS_SERIALIZER": "apps.accounts.serializers.CustomUserSerializer",
 }
 
